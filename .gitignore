@@ -1,0 +1,14 @@
+# 模型文件太大（491MB），GitHub 单文件上限 100MB，不上传
+models/*.gguf
+
+# 编译产物
+build/
+
+# 程序运行时生成的临时文件
+notes/_prompt.txt
+
+# VS Code 本地状态（可选，保留 .vscode 的任务配置）
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
